@@ -81,3 +81,5 @@ audio.pl{width:100%}.msg{font-size:16px;color:var(--coral);font-weight:700;min-h
 .link+.link{margin-top:0}
 @media (max-height:640px){.play .ctl{margin-top:6px}.play .ctl button{min-height:40px}.turn{min-height:62px}.turn img{height:60px}}
 .days button,.days span{white-space:nowrap;font-size:14px;gap:3px}.days{gap:7px}.days svg{width:15px;height:15px;flex:none}.streak>div:first-child{flex:none}.streak small{white-space:nowrap}.wk{gap:4px}.wk i{width:27px;height:36px}
+.rw{display:flex;align-items:center;justify-content:center;gap:26px;flex:none}.play .msg{flex:none;text-align:center}.play .say{margin:0}
+@media (max-height:680px){.rb{width:84px;height:84px}.rb svg{width:38px;height:38px}.say span{padding:6px 14px;font-size:17px}.play .mid{gap:12px}}
