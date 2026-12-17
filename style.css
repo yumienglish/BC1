@@ -105,3 +105,5 @@ body.film .sheet{background:#1f2246;color:#fff;box-shadow:none;padding:12px}body
 @media (max-height:640px){.scr{aspect-ratio:16/9}.intro .post img{aspect-ratio:3/2.4!important}}
 .fb2 u{text-decoration:none;display:inline-block;vertical-align:3px;margin-left:9px;font-size:12px;font-weight:800;letter-spacing:.3px;background:#4a5090;color:#dfe2ff;border-radius:8px;padding:2px 7px}
 .mid:has(.say[hidden]) .vm{display:none}
+.dr{display:flex;align-items:baseline;justify-content:center;gap:9px;width:100%;min-height:52px;margin-top:12px;border-radius:99px;background:#f1f3fb;padding:12px 16px}.dr b{font-size:17px}.dr span{font-size:14px;color:var(--mut)}
+.dr b,.dr span{white-space:nowrap}.fb2 .tx{margin-right:2px}.fb2 u{margin-left:6px}
