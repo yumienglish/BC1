@@ -2,7 +2,7 @@
    A day = a list of activities; each starts with a Go tap (phones only allow sound / microphone after a tap).
    The phone's own speech recognition checks what she says (free, nothing is stored); without it every turn simply runs on a timer.
    The last activity is a recording → sent with the day's result to the homework server (mail to the teacher). */
-const SCRIPT_URL = '';
+const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyAom9bBpL0ms0VD7_bz5w691011llkFzttYSjKDyRyMCjLLeUZ4EZGGJLtLMFWuiV4sA/exec';
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)], APP = $('#app'), AUD = $('#aud');
 const CO = /[?&]co=1/.test(location.search), SPD = +(location.search.match(/[?&]spd=([\d.]+)/) || [])[1] || 1;   // ?co=1 teacher: everything open · ?spd= only for tests
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
