@@ -107,3 +107,6 @@ body.film .sheet{background:#1f2246;color:#fff;box-shadow:none;padding:12px}body
 .mid:has(.say[hidden]) .vm{display:none}
 .dr{display:flex;align-items:baseline;justify-content:center;gap:9px;width:100%;min-height:52px;margin-top:12px;border-radius:99px;background:#f1f3fb;padding:12px 16px}.dr b{font-size:17px}.dr span{font-size:14px;color:var(--mut)}
 .dr b,.dr span{white-space:nowrap}.fb2 .tx{margin-right:2px}.fb2 u{margin-left:6px}
+/* Real scene (18/12): question under the video + PIN box */
+.qz{margin-top:14px;text-align:center}.qz h3{font-size:21px;margin:0 0 2px}.ops{display:flex;flex-direction:column;gap:9px;margin-top:12px}.ops button{min-height:50px;border-radius:16px;background:#fff;border:2px solid #e3e6f3;font-size:17px;font-weight:700;padding:10px 14px}.ops button.ok{background:#d9f6e4;border-color:#4fbf7f}.ops button.no{background:#fde2e2;border-color:#ef8b8b;opacity:.7}
+.pinbox{position:fixed;inset:0;background:rgba(35,38,74,.45);display:flex;align-items:center;justify-content:center;padding:20px;z-index:50}.pinbox .card{width:100%;max-width:360px;text-align:center}.pinbox img{height:90px}.pinbox .field{text-align:center;font-size:24px;letter-spacing:6px}.pinbox .link{display:block;margin:10px auto 0}
