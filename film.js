@@ -16,8 +16,9 @@ const dots = s => s.split(' ').map(w => { const m = w.match(/^([^\p{L}]*\p{L})(.
 const JOBK = new Set('teacher student architect actor athlete musician artist banker singer attendant pharmacist salesperson sales doctor nurse manager accountant engineer chef writer scientist photographer pilot customer receptionist businessman'.split(' '));
 const kst = t => t.slice(0, Math.max(4, t.length - 2)), kmatch = (h, j) => h.startsWith(kst(j)) || j.startsWith(kst(h));
 const isJob = t => JOBK.has(t) || JOBK.has(t.slice(0, -1)) || JOBK.has(t.slice(0, -2));
-function keyOk(e, heard) { const T = toks(e), H = toks(String(heard).replace(/\bno problem\b/gi, 'problem')), J = H.join(''), eNeg = T.includes('not'), hNeg = H.includes('not') || H[0] === 'no';
-  if ((eNeg && !hNeg) || (!eNeg && T[0] !== 'no' && hNeg)) return false; return T.every(t => !isJob(t) || J.includes(kst(t)) || H.some(h => kmatch(h, t))); }
+const noNP = s => String(s).replace(/\bno problem\b/gi, 'problem');
+function keyOk(e, heard) { const T = toks(noNP(e)), H = toks(noNP(heard)), J = H.join(''), eNeg = T.includes('not') || T[0] === 'no', hNeg = H.includes('not') || H[0] === 'no';
+  if ((eNeg && !hNeg) || (!eNeg && hNeg)) return false; return T.every(t => !isJob(t) || J.includes(kst(t)) || H.some(h => kmatch(h, t))); }
 // …and a job she says must be one of the jobs of this turn ("No, I'm not. I'm a banker." ≠ "No, I'm not. I'm a sales rep.")
 function which(ask, heard) { const SJ = ask.flatMap(a => a[0]).flatMap(e => toks(e).filter(isJob)); if (SJ.length && toks(heard).filter(isJob).some(h => !SJ.some(j => kmatch(h, j)))) return null; let b = null; ask.forEach((a, i) => a[0].forEach(e => { const r = score(e, heard); if (good(r) && keyOk(e, heard) && (!b || r.hit.size > b.r.hit.size || (r.hit.size === b.r.hit.size && r.s > b.r.s))) b = { i, r, e }; })); return b; }
 
