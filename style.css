@@ -165,3 +165,28 @@ body.film .sheet{background:#1f2246;color:#fff;box-shadow:none;padding:12px}body
 .mo .dr span{white-space:normal}
 .mo .les{border-top:2px solid #f1f3fb;margin-top:16px;padding-top:14px}
 .tb s{text-decoration:none;color:transparent;border-bottom:2.5px solid #c9a94a}
+/* round 2 (cô 20/12): sure? sheet, confetti, 🔊 on bubbles, ‹ Back, Real scene card */
+.cfm{position:fixed;inset:0;background:rgba(35,38,74,.5);display:flex;align-items:flex-end;justify-content:center;padding:20px 16px max(24px,env(safe-area-inset-bottom));z-index:55}
+.cfm .card{width:100%;max-width:420px;text-align:center;margin:0}
+.cfm h2{font-size:22px;margin:4px 0 16px}
+.cfm .link{margin:8px auto 0}
+canvas.cf{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:60}
+[data-rk],[data-ra]{cursor:pointer}
+.sp{display:inline-flex;vertical-align:-2px;width:17px;height:17px;opacity:.42;margin-left:2px}
+.sp svg{width:17px;height:17px}
+.fb2.me .sp,.tb .sp{opacity:.5}
+.ctl>span{display:flex;gap:8px}
+.turn[hidden]{display:none}
+.scn{display:flex;align-items:center;gap:14px;width:100%;padding:12px 16px 12px 12px;text-align:left;background:linear-gradient(120deg,#fff 40%,#fff3cf);border:3px solid var(--yel)}
+.scn .th{position:relative;flex:none;width:124px;height:82px;border-radius:16px;overflow:hidden;background:#23264a}
+.scn .th img{width:100%;height:100%;object-fit:cover}
+.scn .th i{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;background:var(--yel);display:flex;align-items:center;justify-content:center}
+.scn .th svg{width:18px;height:18px;fill:var(--ink);margin-left:2px}
+.scn .tx{min-width:0}
+.scn b{display:block;font-size:20px;line-height:1.15}
+.scn .tx span{display:block;font-size:14px;color:var(--mut);margin-top:3px;line-height:1.3}
+.qz{margin-top:10px}
+.qz h3{font-size:20px}
+.ops{gap:7px;margin-top:8px}
+.ops button{min-height:46px;padding:8px 14px}
+.ops button[hidden]{display:none}
