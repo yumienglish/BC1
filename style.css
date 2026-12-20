@@ -110,3 +110,54 @@ body.film .sheet{background:#1f2246;color:#fff;box-shadow:none;padding:12px}body
 /* Real scene (18/12): question under the video + PIN box */
 .qz{margin-top:14px;text-align:center}.qz h3{font-size:21px;margin:0 0 2px}.ops{display:flex;flex-direction:column;gap:9px;margin-top:12px}.ops button{min-height:50px;border-radius:16px;background:#fff;border:2px solid #e3e6f3;font-size:17px;font-weight:700;padding:10px 14px}.ops button.ok{background:#d9f6e4;border-color:#4fbf7f}.ops button.no{background:#fde2e2;border-color:#ef8b8b;opacity:.7}
 .pinbox{position:fixed;inset:0;background:rgba(35,38,74,.45);display:flex;align-items:center;justify-content:center;padding:20px;z-index:50}.pinbox .card{width:100%;max-width:360px;text-align:center}.pinbox img{height:90px}.pinbox .field{text-align:center;font-size:24px;letter-spacing:6px}.pinbox .link{display:block;margin:10px auto 0}
+/* cô 20/12 – wait for her: Next ›, 🔁, turns with no clock, last lines scroll back */
+.turn.nx{justify-content:center;background:var(--mint);color:var(--ink);padding:8px 24px;animation:nxp 1.8s ease-in-out infinite}
+.fm .turn.nx{background:var(--mint);color:var(--ink)}
+.turn.nx img,.turn.nx .bar{display:none}
+.turn.nx b{font-size:25px}
+.turn.nx.ears .mic{display:block;animation:mic 1s infinite}
+@keyframes nxp{50%{box-shadow:0 0 0 5px rgba(35,132,95,.28)}}
+.turn.nob .bar{visibility:hidden}
+.rp{position:absolute;left:12px;top:12px;z-index:3;width:46px;height:46px;border-radius:50%;background:rgba(13,14,34,.66);color:#fff;display:flex;align-items:center;justify-content:center}
+.rp[hidden]{display:none}
+.rp svg{width:24px;height:24px}
+.vb .rp{left:auto;right:12px;top:10px}
+.talk{justify-content:flex-start;scroll-behavior:smooth}
+.talk>:first-child{margin-top:auto}
+.fb2.old{opacity:.55}
+.play .bub{overflow-y:auto;justify-content:flex-start;scroll-behavior:smooth}
+.bub>:first-child{margin-top:auto}
+.bub>:last-child{margin-bottom:auto}
+.tb{flex:none}
+.tb .hp{display:block;margin:8px 0 0 auto;min-height:40px;padding:6px 16px}
+.tb .you{display:block;font-size:15px}
+.shf{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
+.shf .you{font-size:20px;color:var(--ink)}
+.shf .g{color:var(--green)}
+.shf .m{color:var(--coral);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+/* home: one big button, a small line, the rest inside More */
+.now .sub{text-align:center;margin-top:10px}
+.guide{padding:16px 14px}
+.guide ol{list-style:none;margin:0 0 14px;padding:0;display:flex;gap:6px;counter-reset:g}
+.guide li{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;counter-increment:g}
+.guide li::before{content:counter(g);position:absolute;left:2px;top:0;width:24px;height:24px;border-radius:50%;background:var(--yel);font-size:14px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.guide img{height:62px}
+.guide b{font-size:17px;margin-top:4px;line-height:1.1}
+.guide span{font-size:13px;color:var(--mut);line-height:1.2}
+.gotit{display:block;margin:0 auto;min-height:48px;padding:10px 38px;border-radius:99px;background:var(--ink);color:#fff;font-weight:800;font-size:17px}
+.streak{padding:10px 16px}
+.streak b{font-size:22px}
+.streak small{font-size:13px}
+.wk i{height:30px}
+.mo{padding:6px 18px}
+.mo summary{list-style:none;display:flex;justify-content:center;align-items:center;gap:8px;min-height:44px;font-weight:800;font-size:18px;color:var(--mut);cursor:pointer}
+.mo summary::-webkit-details-marker{display:none}
+.mo summary i{font-style:normal;transition:transform .2s}
+.mo[open]{padding-bottom:18px}
+.mo[open] summary{margin-bottom:8px}
+.mo[open] summary i{transform:rotate(180deg)}
+.mh{font-size:15px;font-weight:800;color:var(--mut);margin-bottom:10px}
+.mo .days{margin-bottom:4px}
+.mo .dr{flex-direction:column;align-items:center;gap:2px;text-align:center}
+.mo .dr span{white-space:normal}
+.mo .les{border-top:2px solid #f1f3fb;margin-top:16px;padding-top:14px}
